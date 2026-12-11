@@ -18,8 +18,8 @@ and theme variables, so it follows your theme.
 
 ## Installation
 
-### HACS
-Add this repository as a custom repository of type **Dashboard**, install it, and reload your browser.
+### Marketplace (formerly HACS)
+In the Marketplace, add this repository as a custom repository of type **Dashboard**, install it, and reload your browser.
 
 ### Manual
 1. Copy `dist/qingping-alarm-clock-card.js` into `<config>/www/`.
