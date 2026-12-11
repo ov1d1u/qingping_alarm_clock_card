@@ -19,7 +19,9 @@ and theme variables, so it follows your theme.
 ## Installation
 
 ### Marketplace (formerly HACS)
-In the Marketplace, add this repository as a custom repository of type **Dashboard**, install it, and reload your browser.
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=ov1d1u&repository=qingping_alarm_clock_card&category=plugin)
+
+Or, in the Marketplace, add this repository as a custom repository of type **Dashboard**, install it, and reload your browser.
 
 ### Manual
 1. Copy `dist/qingping-alarm-clock-card.js` into `<config>/www/`.
