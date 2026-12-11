@@ -69,3 +69,5 @@ jobs:
       - uses: hacs/action@main
         with:
           category: plugin
+          # The README has no screenshot yet. Remove this once one is added.
+          ignore: images

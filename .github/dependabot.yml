@@ -7,6 +7,11 @@ updates:
     groups:
       build-tooling:
         dependency-type: development
+    ignore:
+      # TypeScript 7 is the native rewrite without the JavaScript API that
+      # @rollup/plugin-typescript needs. Stay on 5.x until the plugin supports it.
+      - dependency-name: typescript
+        versions: [">=6.0.0"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
